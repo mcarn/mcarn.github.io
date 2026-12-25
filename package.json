@@ -37,7 +37,7 @@
     "@playwright/test": "^1.66.1",
     "@stylistic/eslint-plugin": "^6.1.0",
     "@tailwindcss/typography": "^0.5.20",
-    "@typescript-eslint/parser": "^8.76.0",
+    "@typescript-eslint/parser": "^8.77.0",
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-astro": "^3.2.3",
